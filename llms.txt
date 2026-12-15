@@ -1,0 +1,19 @@
+# python-logistics-domain-onboarding-domain-logistics-python-a
+
+> Python shipment workflow with SPF DKIM DMARC onboarding through one Infrai client.
+
+## What this repository proves
+
+User outcome: A typed shipment decision and sender-domain setup in one runnable Python example.
+Use case: logistics-email-domain
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.email.send`
+
+Infrai capabilities used: email.send, dns.domain.verify, dns.record.upsert, email.domain.verify
+Runnable entry points: see README.md
+Verification sources: `test_shipment_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
